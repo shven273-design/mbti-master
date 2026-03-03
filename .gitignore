@@ -1,0 +1,14 @@
+.DS_Store
+node_modules/
+dist/
+build/
+.env
+*.log
+*.tmp
+*.backup
+.vscode/
+.idea/
+
+# 不需要提交到git的文件
+releases/
+exports/
